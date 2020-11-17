@@ -2,7 +2,7 @@
 
 ## 스위프트 UI 적응하기
 
-ViewModel 흐름을 파악하기 위해 유투브 SwiftUI Tutorial을 따라해보았다. <br>
+SwiftUI에서 MVVM 흐름을 파악하기 위해 유투브 SwiftUI Tutorial을 따라해보았다. <br>
 오늘은 [네비게이터: 재명, 드라이버: 어진] 짝 코딩으로 진행했다.
 
 #### 우리의 두 번째 SwiftUI 앱
@@ -14,7 +14,7 @@ ViewModel 흐름을 파악하기 위해 유투브 SwiftUI Tutorial을 따라해�
 
   ![image](https://user-images.githubusercontent.com/26567846/99398457-ca558e00-2927-11eb-8e0d-472fa80a9b9c.png)
 
-👉  [SwiftUI Tutorial]()
+👉  [SwiftUI Youtube Tutorial](https://www.youtube.com/watch?v=LntH6moCuo0)
 
 
 ## 내일 할 일 
