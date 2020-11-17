@@ -3,7 +3,7 @@
 * [Ground Rules](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Ground-Rules)
 
 ### 데일리 스크럼 🍕
-* [1주차]()
+* [1주차](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 * [2주차]()
 * [3주차]()
 * [4주차]()
