@@ -1,7 +1,6 @@
 ### Documents 📄
-* [DB 명세서](https://github.com/boostcamp-2020/IssueTracker-17/wiki/DB-명세서)
-* [Ground Rules](https://github.com/boostcamp-2020/IssueTracker-17/wiki/Ground-Rule)
-* [API documents](https://github.com/boostcamp-2020/IssueTracker-17/wiki/API-documents)
+* [DB 명세서]()
+* [Ground Rules]()
 
 ### 데일리 스크럼 🍕
 * [1주차]()
@@ -32,10 +31,6 @@
 * [4주차]()
 * [5주차]()
 
-
-### 오프라인 회의록 📝
-* [10월 27일](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5B%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8%5D-10%EC%9B%94-27%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-* [11월 02일](https://github.com/boostcamp-2020/IssueTracker-17/wiki/%5B%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8%5D-11%EC%9B%94-02%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### API 명세서 목록
 * [API]()
