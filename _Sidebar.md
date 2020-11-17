@@ -1,6 +1,6 @@
 ### Documents 📄
 * [DB 명세서]()
-* [Ground Rules]()
+* [Ground Rules](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Ground-Rules)
 
 ### 데일리 스크럼 🍕
 * [1주차]()
