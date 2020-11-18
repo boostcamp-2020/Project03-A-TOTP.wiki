@@ -16,6 +16,25 @@ SwiftUI에서 MVVM 흐름을 파악하기 위해 유투브 SwiftUI Tutorial을 �
 
 👉  [SwiftUI Youtube Tutorial](https://www.youtube.com/watch?v=LntH6moCuo0)
 
+## twilio authy 유스 케이스 적어보기
+
+- 상세 스펙에 적힌 사항들과 거의 들어 맞는 상용앱이 있었다. 그래서 이 앱을 분석해보기로 했다. 스크린샷을 찍어서 키노트에 유스케이스를 적어보았다. (아직 사용자 스토리와 유스 케이스가 헷갈리는데 우리가 적은 건 유스케이스인 것 같다.) 
+
+- 분석하다보니 우리가 무엇을 만들어야 할지 감이 왔다. 이를 토대로 우리만의 앱을 만들어볼 수 있을 것 같다.
+
+    ![image](https://user-images.githubusercontent.com/44443949/99468171-534de300-2983-11eb-9dc2-6d6484d087a2.png)
+
+👉  [Twilio Authy](https://apps.apple.com/kr/app/twilio-authy/id494168017#?platform=iphone)
+
+## 현재 시간 + 키 값으로 6자리 수 생성하기
+
+- TOTP 비밀번호 생성 알고리즘이 궁금하여 직접 swift로 구현해 보았다. 다행히 애플에서 cryptoKit과 인터넷에 돌아다니는 TOTP 샘플 코드들이 있어서 쉽게 구현할 수 있었다. 정해 놓은 주기 마다 새로운 번호가 생성되는 것이 신기했다.
+
+    ![image](https://user-images.githubusercontent.com/44443949/99467778-72984080-2982-11eb-801c-384907b843d7.png)
+
+
+👉  [Apple CryptoKit](https://developer.apple.com/documentation/cryptokit)<br>
+👉  [CryptoKit TOTP Generation](https://developer.apple.com/forums/thread/120918)
 
 ## 내일 할 일 
 
@@ -35,4 +54,3 @@ SwiftUI에서 MVVM 흐름을 파악하기 위해 유투브 SwiftUI Tutorial을 �
 
 #### 재명 
 
-- 
