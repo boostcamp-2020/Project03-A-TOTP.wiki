@@ -7,7 +7,7 @@ SwiftUI에서 MVVM 흐름을 파악하기 위해 유투브 SwiftUI Tutorial을 �
 
 #### 우리의 두 번째 SwiftUI 앱
 
-- change name 버튼을 클릭하면 "어진"에서 "재명"으로 바뀌는 것을 볼 수 있다!
+- change 버튼을 클릭하면 "어진"에서 "재명"으로 바뀌는 것을 볼 수 있다!
   ![](https://user-images.githubusercontent.com/26567846/99397951-12c07c00-2927-11eb-8f18-117896989adb.png)
 
 - 테스트 코드도 작성해보았다 😀
