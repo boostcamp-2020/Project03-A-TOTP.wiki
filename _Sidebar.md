@@ -1,5 +1,5 @@
 ### Documents 📄
-* [DB 명세서]()
+* [DB 명세서](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/DB)
 * [Ground Rules](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Ground-Rules)
 * [WEB 폴더구조](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/WEB-%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0)
 * [Backlog](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Backlog)
