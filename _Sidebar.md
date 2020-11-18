@@ -36,4 +36,4 @@
 
 
 ### API 명세서 목록
-* [API]()
+* [API](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/API)
