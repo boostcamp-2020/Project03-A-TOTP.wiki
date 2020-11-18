@@ -52,8 +52,8 @@
 
 ### 브랜치
 
-dev-iOS -> release-iOS
-dev-FE  -> release-FE
-dev-BE  -> releaes-BE
+- dev-iOS -> release-iOS
+- dev-FE  -> release-FE
+- dev-BE  -> releaes-BE
 
 mysql 2개 databases
