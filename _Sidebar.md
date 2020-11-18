@@ -1,7 +1,7 @@
 ### Documents 📄
 * [DB 명세서]()
 * [Ground Rules](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Ground-Rules)
-* [Web 폴더구조]()
+* [WEB 폴더구조](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/WEB-%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0)
 
 ### 데일리 스크럼 🍕
 * [1주차](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC)
