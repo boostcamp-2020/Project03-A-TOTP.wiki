@@ -12,7 +12,6 @@
 <summary> 1주차 </summary>
 <p>
 
-- [Day1]
 - [Day2](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day3](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-03-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day4](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-04-%EC%8A%A4%ED%81%AC%EB%9F%BC)
