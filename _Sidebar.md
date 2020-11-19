@@ -1,3 +1,4 @@
+
 ### Documents 📄
 * [DB 명세서](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/DB)
 * [Ground Rules](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Ground-Rules)
@@ -134,11 +135,14 @@
 ### 개발일지
 
 <details>
-<summary> iOS</summary>
+<summary> <b>iOS</b> </summary>
+
+
 
 <details>
 <summary> 1주차 </summary>
 <p>
+
 
 - [Day1](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-01-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80---iOS)
 - [Day2](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-iOS)
@@ -199,8 +203,11 @@
 
 </details>
 
+
+<br>
+
 <details>
-<summary> WEB</summary>
+<summary> <b> WEB</b></summary>
 
 <details>
 <summary> 1주차 </summary>
