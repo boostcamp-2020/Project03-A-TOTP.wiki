@@ -6,6 +6,9 @@
 * [Backlog](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Backlog)
 * [FlowChart](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/FlowChart)
 
+### API 명세서 목록
+* [API](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/API)
+
 ### 데일리 스크럼 🍕
 
 <details>
@@ -333,7 +336,3 @@
 
 </p>
 </details>
-
-
-### API 명세서 목록
-* [API](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/API)
