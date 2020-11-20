@@ -5,9 +5,7 @@
 backlog
 ===
 
-<details>
-<summary>목차</summary>
-<div markdown="1">
+## 목차
 
 - **[회원가입](#회원가입)**
     - [회원가입페이지](#회원가입-페이지)
@@ -25,8 +23,6 @@ backlog
     - [개인정보 수정 페이지](#개인정보-수정-페이지)
 
 
-</div>
-</details>
 
 
 
