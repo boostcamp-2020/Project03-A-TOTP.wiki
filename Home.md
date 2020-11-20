@@ -43,7 +43,7 @@ TOTP가 궁금한 사람들 소개
 
 #### [J135 이도경](https://github.com/dogyeong)
 - 생일: 10월 2일
-- 별자리: 천칭자리 :scales: [(운세)](https://photowork.co.kr/132?category=1136555)
+- 별자리: 천칭자리 ⚖️  [(운세)](https://photowork.co.kr/132?category=1136555)
 - MBTI: ISTJ-T *청렴결백한 논리주의자, 세상의 소금형*
 - 취미: 유튜브 표류, 맛집탐방
 - 꿈: 돈많은 백수
