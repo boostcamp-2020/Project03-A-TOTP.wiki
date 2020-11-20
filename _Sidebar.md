@@ -73,66 +73,12 @@
 </details>
 
 ### 피어세션 👨‍👦‍👦
-<details>
-<summary> 1주차 </summary>
-<p>
+- [1주차]
+- [2주차]
+- [3주차]
+- [4주차]
+- [5주차]
 
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 2주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 3주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 4주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 5주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
 
 ### 개발일지
 
@@ -276,66 +222,11 @@
 
 
 ### 회고 ✏
-<details>
-<summary> 1주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 2주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 3주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 4주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
-
-<details><summary> 5주차 </summary>
-<p>
-
-- [Day1]
-- [Day2]
-- [Day3]
-- [Day4]
-- [Day5]
-
-</p>
-</details>
+- [1주차]
+- [2주차]
+- [3주차]
+- [4주차]
+- [5주차]
 
 ### 기술문서 📚
 
