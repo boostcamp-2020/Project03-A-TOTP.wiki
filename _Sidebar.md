@@ -6,8 +6,12 @@
 * [Backlog](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Backlog)
 * [FlowChart](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/FlowChart)
 
+<br>
+
 ### API 명세서 목록
 * [API](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/API)
+
+<br>
 
 ### 데일리 스크럼 🍕
 
@@ -22,20 +26,18 @@
 
 </p>
 </details>
+<details>
+<summary> 2주차 </summary>
+<p>
 
-  <details>
-  <summary> 2주차 </summary>
-  <p>
+- [Day1]
+- [Day2]
+- [Day3]
+- [Day4]
+- [Day5]
 
-  - [Day1]
-  - [Day2]
-  - [Day3]
-  - [Day4]
-  - [Day5]
-
-  </p>
-  </details>
-
+</p>
+</details>
 <details><summary> 3주차 </summary>
 <p>
 
@@ -72,6 +74,8 @@
 </p>
 </details>
 
+<br>
+
 ### 피어세션 👨‍👦‍👦
 - [1주차]
 - [2주차]
@@ -79,6 +83,7 @@
 - [4주차]
 - [5주차]
 
+<br>
 
 ### 개발일지
 
@@ -90,7 +95,6 @@
 <details>
 <summary> 1주차 </summary>
 <p>
-
 
 - [Day1](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-01-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80---iOS)
 - [Day2](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-iOS)
@@ -220,6 +224,7 @@
 
 </details>
 
+<br>
 
 ### 회고 ✏
 - [1주차](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
@@ -228,6 +233,10 @@
 - [4주차]
 - [5주차]
 
+<br>
+
 ### 기술문서 📚
+
+<br>
 
 ### 궁금증 🧐
