@@ -1,5 +1,3 @@
-# Day 04 개발일지
-
 ## BE Sequelize Model 구현
 - 데이터 베이스 2개 연결
 - seeder 더미 데이터 구현
