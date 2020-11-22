@@ -52,7 +52,7 @@ MAC의 한 종류로, 해시 함수와 비밀 키로 MAC을 만드는 방식이�
 
 ### 파라미터
 
-- `H` : 해시 함수. MD5 or SHA-1 등 여러 함수가 될 수 있다. 해시 함수는 임의의 길이의 입력을 받아서 고정된 길이($l$)의 출력값(l = 128 for MD5 and l = 160 for SHA-1)을 계산한다
+- `H` : 해시 함수. MD5 or SHA-1 등 여러 함수가 될 수 있다. 해시 함수는 임의의 길이의 입력을 받아서 고정된 길이(`l`)의 출력값(`l` = 128 for MD5 and `l` = 160 for SHA-1)을 계산한다
 - `Text` : MAC 함수가 적용될 데이터
 - `K` : 메세지 인증 비밀 키. 최대 64바이트를 넘을 수 없다. 만약 64바이트보다 작으면  64바이트가 되도록 뒷부분을 0으로 채운다
 - `ipad`(inner pad) : 0x36이 64번 반복되는 64바이트 문자열
@@ -61,7 +61,7 @@ MAC의 한 종류로, 해시 함수와 비밀 키로 MAC을 만드는 방식이�
 ### 공식
 <a href="https://www.codecogs.com/eqnedit.php?latex=\textup{HMAC}_{k}&space;=&space;H(K&space;\oplus&space;\textup{opad},&space;H(K&space;\oplus&space;\textup{ipad},&space;\textup{Text}))" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\textup{HMAC}_{k}&space;=&space;H(K&space;\oplus&space;\textup{opad},&space;H(K&space;\oplus&space;\textup{ipad},&space;\textup{Text}))" title="\textup{HMAC}_{k} = H(K \oplus \textup{opad}, H(K \oplus \textup{ipad}, \textup{Text}))" /></a>
 
-- `K`는 길 필요는 없지만 최소 $l$ 만큼 되는 것이 좋다
+- `K`는 길 필요는 없지만 최소 `l` 만큼 되는 것이 좋다
 - HMAC 결과값을 80비트까지 선택적으로 자르는 것이 허용된다
 
 <br>
