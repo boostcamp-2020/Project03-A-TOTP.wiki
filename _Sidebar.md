@@ -231,6 +231,6 @@
 ### 기술문서 📚
 
 - [Travis CI](https://www.notion.so/shroad/Travis-CI-a5f1522e639648f193baf17112907bbf)
-- [HMAC] (https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/HMAC)
+- [HMAC](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/HMAC)
 
 ### 궁금증 🧐
