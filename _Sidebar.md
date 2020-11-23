@@ -104,7 +104,7 @@
 <details><summary> 2주차 </summary>
 <p>
 
-- [Day1]()
+- [Day1](Day 08 개발일지 iOS)
 - [Day2]()
 - [Day3]()
 - [Day4]()
