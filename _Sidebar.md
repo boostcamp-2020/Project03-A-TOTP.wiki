@@ -173,7 +173,7 @@
 <details><summary> 2주차 </summary>
 <p>
 
-- [Day1]()
+- [Day1](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-08-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)
 - [Day2]()
 - [Day3]()
 - [Day4]()
