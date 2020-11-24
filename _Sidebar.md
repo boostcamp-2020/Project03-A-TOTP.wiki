@@ -240,5 +240,6 @@
 - [React]
 - [사용자 스토리 활용하기](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [csrf](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/csrf)
+- [대칭키&비대칭키(공개키)]
 
 ### 궁금증 🧐
