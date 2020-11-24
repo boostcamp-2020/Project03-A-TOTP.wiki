@@ -116,11 +116,7 @@ Security Token 검증의 한 종류로 세션을 사용할 수 없는 환경에�
 서버에 따로 토큰 값을 저장할 필요가 없어 세션을 이용한 검증보다 개발 공수가 적은 편입니다.<br>
 피싱 사이트에서는 도메인이 달라 쿠키에 값을 저장하지 못하므로(Same Origin 정책) 가능한 방어 기법입니다.<br>
 
-- HTTP Strict Transport Security (HSTS)
 - 쿠키 이름이 `__Host-` 로 시작하는 것이 좋다 (보안상 추가적인 이점)
-- Sign cookie
-- Bind cookie to user
-- Use custom HTTP header to send request token
 
 <br>
 
