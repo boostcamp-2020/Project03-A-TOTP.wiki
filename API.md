@@ -53,8 +53,8 @@ API 명세
     
     ``` json
     {
-        result: true,
-        QRCode: "QRCode base32 Data" OR "SecretKey"
+        "result": true,
+        "QRCode": "QRCode base32 Data" OR "SecretKey"
     }
     ```
     </details>
@@ -74,12 +74,10 @@ API 명세
     
     ``` json
     {
-        result: true(중복되는 값이 없다면) OR false(중복되는 값이 있다면)
+        "result": true(중복되는 값이 없다면) OR false(중복되는 값이 있다면)
     }
     ```
     </details>
-
-- ### `/dup-id`
 
 ## 로그인
 - #### prefix :`/auth`
