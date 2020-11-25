@@ -118,6 +118,12 @@ Security Token 검증의 한 종류로 세션을 사용할 수 없는 환경에�
 
 - 쿠키 이름이 `__Host-` 로 시작하는 것이 좋다 (보안상 추가적인 이점)
 
+> 로그인, 회원가입은 reCaptcha로 막는다
+
+> 그 외의 form 요청은 cookie를 hidden 타입으로 넣는다
+
+> 그 외의 ajax 요청은 custom header를 체크한다?
+
 <br>
 
 ## 참조
