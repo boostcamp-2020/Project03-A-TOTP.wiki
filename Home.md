@@ -91,7 +91,7 @@ TOTP가 궁금한 사람들 소개
 | 월 | 화 | 수 | 목 | 금 | 토 | 일 | 주차 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | [1](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-01-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web) | [2](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-02-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | [3](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-03-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | [4](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-04-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | [5](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-05-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | 6  | 7  | `1주차` |
-| [8](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-08-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | [9](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-09-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | [10]() | [11]() | [12]() | 13 | 14 | `2주차` |
+| [8](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-08-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | [9](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-09-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web)  | [10](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-10-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-Web) | [11]() | [12]() | 13 | 14 | `2주차` |
 | [15]() | [16]() | [17]() | [18]() | [19]() | 20 | 21 | `3주차` |
 | [22]() | [23]() | [24]() | [25]() | [26]() | 27 | 28 | `4주차` |
 | [29]() | [30]() | [31]() | [32]() | [33]() | 34 | 35 | `5주차` |
