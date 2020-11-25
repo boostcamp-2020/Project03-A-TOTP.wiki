@@ -2,8 +2,14 @@
 
 ### csrf
 
-csrf에 대한 조사를 하면서 코드로 구현하고자 했습니다. [여기](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)에 csrf에 대한 내용과 대처방법이 잘 정리되어 있습니다.
+csrf에 대한 조사를 하면서 코드로 구현하고자 했습니다. [여기](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)에 csrf에 대한 내용과 대처방법이 잘 정리되어 있습니다만.. 적용하기가 쉽지 않습니다.
 
+나와있는 방어 방법은
+1. csrf 토큰 사용
+2. 세션 쿠키는 SameSite 속성 적용
+3. 커스텀 헤더, 표준 헤더로 origin 검사, double submit cookie 중 1가지 이상 적용
+
+정도가 있는데 3번은 구현하였고, 1,2번은 세션을 구현하면서 추가적으로 구현하면 될 것 같습니다.
 
 
 
@@ -12,9 +18,14 @@ csrf에 대한 조사를 하면서 코드로 구현하고자 했습니다. [여�
 
 ## 개인 회고
 
-- 강진구
+### 강진구
 
-- 문석암
+### 문석암
 
 
-- 이도경
+### 이도경
+
+csrf를 공부하면서 시간을 많이 썻고 헷갈리는 부분이 많았는데 나중에 이것도 정리해서 글로 써야겠다.<br>
+그리고 reCaptcha를 공부했는데 v3는 사용자와의 인터랙션없이 검증한다는 방식인것도 처음 알았다 (이것도 글로..)<br>
+지금 개발속도가 좀 더딘 느낌이긴 한데 기초를 잡아가는 느낌이라 시간이 지나면 좀 더 속도가 날것같다. 목표달성을 위해 내일은 좀 더 달려야 할듯..
+
