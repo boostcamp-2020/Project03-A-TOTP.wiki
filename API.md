@@ -22,13 +22,12 @@ API 명세
 
 ## 회원가입
 
-- #### prefix : `/user`
+- #### prefix : `api/user`
 
 | URL           | Method | Description                                      |
 | ------------- | ------ | ------------------------------------------------ |
-| /             | post   | 회원가입                                           |
-| /dup-id       | post   | ID 중복확인                                        |
-| /dup-email    | post   | email 중복확인                                     |
+| /             | post   | 회원가입                                          |
+| /check        | post   | ID, email 중복확인                                |
 | /find-id      | post   | ID 찾기                                           |
 | /find-pw      | post   | PW 찾기                                           |
 | /secret-key   | get    | SecretKey 요청                                    |
@@ -42,23 +41,48 @@ API 명세
     
     ``` json
     {
-        test:,
+        "name": "name",
+        "email": "email",
+        "birth": "birth",
+        "phone": "phone",
+        "id": "id",
+        "password": "password"
     }
     ```
     - res
     
     ``` json
     {
-        result: {},
+        result: true,
+        QRCode: "QRCode base32 Data" OR "SecretKey"
     }
     ```
     </details>
 
+- ### `/check`
+    <details>
+    <summary> <b>상세 정보</b> </summary> 
+    
+    - req
+    
+    ``` json
+    {
+        "id": "id" OR "email": "email"
+    }
+    ```
+    - res
+    
+    ``` json
+    {
+        result: true(중복되는 값이 없다면) OR false(중복되는 값이 있다면)
+    }
+    ```
+    </details>
 
 - ### `/dup-id`
 
 ## 로그인
-- #### prefix :`/auth`
+- #### prefix :`api/auth`
 
 | URL           | Method | Description                                      |
 | ------------- | ------ | ------------------------------------------------ |
