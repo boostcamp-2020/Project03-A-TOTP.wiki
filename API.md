@@ -27,7 +27,7 @@ API 명세
 | URL           | Method | Description                                      |
 | ------------- | ------ | ------------------------------------------------ |
 | /             | post   | 회원가입                                          |
-| /check        | post   | ID, email 중복확인                                |
+| /dup-email    | post   | email 중복확인                                    |
 | /find-id      | post   | ID 찾기                                           |
 | /find-pw      | post   | PW 찾기                                           |
 | /secret-key   | get    | SecretKey 요청                                    |
@@ -84,7 +84,8 @@ API 명세
 
 | URL           | Method | Description                                      |
 | ------------- | ------ | ------------------------------------------------ |
-| / | post  | 로그인                                       |
+| /          | post   | 로그인                                               |
+| /dup-id    | post   | id 중복확인                                          |
 
 
 
