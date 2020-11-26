@@ -5,6 +5,7 @@
 * [WEB 폴더구조](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/WEB-%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0)
 * [Backlog](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Backlog)
 * [FlowChart](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/FlowChart)
+* [전송 이메일 템플릿] (https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/%EC%A0%84%EC%86%A1-%EC%9D%B4%EB%A9%94%EC%9D%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ### API 명세서 목록
 * [API](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/API)
