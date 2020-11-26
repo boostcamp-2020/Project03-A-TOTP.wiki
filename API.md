@@ -34,7 +34,7 @@ API 명세
 | /secret-key   | get    | SecretKey 요청                                    |
 | /secret-key   | put    | SecretKey 재발급 요청                            |
 | /email    | get   | email 인증 요청 URL 발송                            |
-| /confrim-email    | get   | email 인증 요청 URL 확인                           |
+| /confirm-email    | get   | email 인증 요청 URL 확인                           |
 
 - ### `/`
     <details>
