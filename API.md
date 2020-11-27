@@ -1,4 +1,5 @@
 
+
 API 명세
 ===
 
@@ -78,6 +79,21 @@ API 명세
     ``` json
     {
         "result": true(중복되는 값이 없다면) OR false(중복되는 값이 있다면)
+    }
+    ```
+    </details>
+    
+- ### `/confirm-email`
+    <details>
+    <summary> <b>상세 정보</b> </summary> 
+    
+    - req
+	    - 이메일 파라미터 전달 필요
+    - res
+    
+    ``` json
+    {
+      "result": true(성공시) OR false(만료시 400 error)
     }
     ```
     </details>
