@@ -62,7 +62,7 @@ TOTP가 궁금한 사람들 소개
 #### [S050 정재명](https://github.com/jjm159)
 - 생일: 1월 5일
 - 별자리: 🐐 염소자리([운세](https://photowork.co.kr/135#:~:text=%EC%97%BC%EC%86%8C%EC%9E%90%EB%A6%AC%EC%97%90%20%EC%8A%A4%ED%8F%AC%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%8A%94,%EC%9D%BC%EC%9D%B4%20%EC%9E%88%EC%9D%84%20%EA%B2%83%EC%9E%85%EB%8B%88%EB%8B%A4.) - 만족스러움)
-- MBTI: ENTJ-A *대담한 통솔자*
+- MBTI: ENTJ-A *대담한 통솔자, 지도자형*
 - 취미: 티비시청, 독서
 - 꿈: 멋진 아빠
 - 좋아하는 음식: 치킨, 돈까스
