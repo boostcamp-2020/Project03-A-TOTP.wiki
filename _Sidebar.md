@@ -244,3 +244,5 @@
 - [대칭키&비대칭키(공개키)](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/%EB%8C%80%EC%B9%AD%ED%82%A4&%EB%B9%84%EB%8C%80%EC%B9%AD%ED%82%A4(%EA%B3%B5%EA%B0%9C%ED%82%A4))
 
 ### 궁금증 🧐
+
+- [세션 관리 프로세스](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/%EC%84%B8%EC%85%98-&-CSRF-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
