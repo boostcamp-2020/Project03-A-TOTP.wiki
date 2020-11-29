@@ -17,6 +17,8 @@ if timeAmount < totalTime - 0.01 {
 }
 ```
 
+<br>
+
 ## 하지만 원형 프로그레스 바는 Circle()로 만드는 것
 
 하지만 ProgressView를 원의 형태로 만드는 방법을 찾지 못했다. Circular ProgressBar의 모든 검색 결과가 Circle()을 사용하여 만드는 방법 뿐이었다.
@@ -42,10 +44,13 @@ Circle()
 
 참고자료: [How to build a circular progress bar in SwiftUI - Simple Swift Guide](https://www.simpleswiftguide.com/how-to-build-a-circular-progress-bar-in-swiftui/)
 
+<br>
 
 ## 색을 채워나가는 게 아니라 지워가는 걸로 바꾸는 법 고민 중
 
 현재 애니메이션은 0에서 30까지 채워나가는 방식으로 구성되어 있다. 그런데 의미적으로는 남은 시간을 표시하는 게 더 좋을 것 같다는 의견이 나왔다. 처음에는 꽉 차 있는 상태고, 시간이 지날 수록 비어나가는 애니메이션으로 표현하는 것이다. 지금은 아직 이 애니메이션을 구현할 방법을 찾지 못하여 이렇게 구현해 놓았지만 향후 남은 시간은 표현하는 방식으로 변경할 예정이다. 
+
+<br>
 
 ## 타이머
 
@@ -53,10 +58,13 @@ Circle()
 
 ![메인뷰프로그래스바비번변경](https://user-images.githubusercontent.com/44443949/100205504-8c202600-2f48-11eb-8fa5-b38fdea06f7a.gif)
 
+<br>
 
 ## 타이머가 publish하는 이벤트를 수신해서 값을 변경시키는 작업을 어떤 식으로 동작하게 하면 좋을 까? 뷰가 onReceive하는 게 좋은 구조인가? 
 
 처음에는 초를 표현하는 Text뷰, 프로그레스 뷰, 비밀번호 Text뷰에서 OnReceive로 로직을 처리해주었다. 그런데 이렇게 하면 뷰에서 데이터 처리 로직을 가지고 있게 된다. 그래서 이를 MainViewModel에 모두 옮기고 Timer에 subscribe하는 방식으로 변경하였다. sink함수에서 Published 데이터를 변경하면 여기에 바인딩 되어 있는 뷰가 자동으로 업데이트 된다. 
+
+<br>
 
 ## 타이머를 그대로 신뢰해도 좋은가? 
 
@@ -66,6 +74,7 @@ Circle()
 
 그래서 프로그레스 바의 값도 매번 정확한 시간을 반영하여 업데이트 하도록 수정해주었다. 
 
+<br>
 
 ## 딱 변하는 그 한 순간만, 정수가 되는 그 한 순간에만 업데이트를 하는 방법이 없을까? 
 
@@ -74,6 +83,7 @@ Circle()
 
 **(지금 보니 lastSeconds가 맞는 변수명인 것 같다..!)**
 
+<br>
 
 ## 타이머의 시작 시간
 
@@ -106,6 +116,7 @@ timer
 ```
 todaySartTime로 오늘의 0시 0분 0초 값을 구하고, 이 순간부터 현재 시간까지 지나온 초값을 구했다. 그리고 이 값을 30초로 모듈러 연산을 해주었다. 
 
+<br>
 
 ## TextView 비밀번호 출력할 때 고민
 
@@ -122,6 +133,7 @@ todaySartTime로 오늘의 0시 0분 0초 값을 구하고, 이 순간부터 현
     .fontWeight(.bold)
 ```
 
+<br>
 
 ## Gradient Extension
 
@@ -147,19 +159,21 @@ extension LinearGradient {
 
 ```
 
+<br>
 
 ## LazyVGrid에서 row 높이 맞추기
 
-
+<br>
 
 ## SwiftUI에는 SearchBar가 없다?!
 
 그래서 TextField를 사용해서 구현했다. 
 
+<br>
 
 ## 뷰 나누기.. 얼마나 잘게 나누고 어디서부터 어디까지 그룹화해야할까??
 
-
+<br>
 
 
 ## 개인 회고
