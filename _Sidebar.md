@@ -245,4 +245,4 @@
 
 ### 궁금증 🧐
 
-- [세션 관리 프로세스](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/%EC%84%B8%EC%85%98-&-CSRF-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
+- [세션 & CSRF 관리 프로세스](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/%EC%84%B8%EC%85%98-&-CSRF-%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
