@@ -118,19 +118,17 @@ Security Token 검증의 한 종류로 세션을 사용할 수 없는 환경에�
 
 - 쿠키 이름이 `__Host-` 로 시작하는 것이 좋다 (보안상 추가적인 이점)
 
-> 로그인, 회원가입은 reCaptcha로 막는다
+<br>
 
-> 그 외의 form 요청은 cookie를 hidden 타입으로 넣는다
+## 결론
 
-> 그 외의 ajax 요청은 custom header를 체크한다?
+우리는 csrf를 어떻게 방어할 것인가?
 
-localStorage는 XSS공격에 취약하다.
-httpOnly 옵션을 사용하는 쿠키는 자바스크립트로 접근할 수 없기 때문에 XSS공격을 막을 수 있다.
-하지만 csrf 공격에는 쿠키가 취약하다.
-그래서 다른 사이트에서 요청했는지 체크하는 수단이 필요하다.
-세션 아이디는 쿠키에 있고 앱을 실행할 때 세션 아이디로 어떤 토큰값을 요청해서 메모리에 저장해두면?
-토큰값을 생성할 때마다 세션에 같이 저장해두면?
-그리고 api 요철할 때 쿠키뿐만 아니라 토큰값을 같이 파라미터로 보내야 하면 될 것이다..
+- 쿠키가 없는 상태의 로그인 csrf 공격은 reCaptcha로 방어
+- 그 외의 일반 csrf는
+  1. Custom Header, Origin/Referer Header 체크
+  2. Synchronizer Token Pattern 적용
+
 
 <br>
 
