@@ -75,3 +75,30 @@
   cookie: sid001 
 }
 ```
+
+### 다중 로그인
+```
+세션 : { 
+  sid001: { 
+    user: john, 
+    scrfToken: csrfTokenQWERTY, 
+    expires: 20201225,
+    isPassedWithOTP: true,
+  }
+  sid002: {
+    user: john, 
+    scrfToken: csrfTokenFASDE, 
+    expires: 20201230,
+    isPassedWithOTP: true,
+  } 
+} 
+유저별 세션 : {
+  john: [sid001, sid002],
+}
+쿠키 : { 
+  cookie: sid001 
+}
+다른 브라우저의 쿠키 : {
+  cookie: sid002
+}
+```
