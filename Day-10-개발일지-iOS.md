@@ -1,64 +1,161 @@
 # Day 10 개발일지 iOS
 
-<br>
-<br>
-
-- 아직 작성 중
-
-<br>
-<br>
-
-## 셀의 뷰모델을 만들어야 하지 않을까?
-
-어진님 캐리 
-
 
 ## 프로그레스 바 
 
+프로그레스 바라는 뷰를 제공해주길래 당연히 이 뷰로 만들어야 하는 줄 알고 이걸로 시도해보았다. 그러다가 다음과 같은 경고 메세지를 받았다. 
 
-## 0.01초 마다 비번 갱신하고 프로그레스바 갱신하고 초 텍스트 갱신하는 게 최선인가? 
+> ProgressView initialized with an out-of-bounds progress value. The value will be clamped to the range of 0...total.
 
+프로그레스뷰에서 onReceive함수를 통해 타이머 이벤트가 발생할 때 마다 timeAmount의 값을 timeInterval(0.01)만큼 더해주었다. 이 때 total 값인 30이 되기 전에 0으로 초기화해야 하는데 30이 넘어가고 나서 0으로 초기화 되었기 때문에 경고창이 뜬 것이다. 그래서 다음과 같이 0.01을 빼서 30을 초과하지 않도록 수정해주었더니 경고가 사라졌다. 
+
+```swift
+if timeAmount < totalTime - 0.01 {
+    timeAmount += 0.01
+} else {
+	timeAmount = 0.0 
+}
+```
+
+## 하지만 원형 프로그레스 바는 Circle()로 만드는 것
+
+하지만 ProgressView를 원의 형태로 만드는 방법을 찾지 못했다. Circular ProgressBar의 모든 검색 결과가 Circle()을 사용하여 만드는 방법 뿐이었다.
+
+```swift
+Circle()
+    .trim(from: 0.0, to: CGFloat(progressAmount / totalTime))
+    .stroke(style: StrokeStyle(
+                lineWidth: CGFloat(strokeWidth),
+                lineCap: .round,
+                lineJoin: .round))
+    .foregroundColor(Color.white)
+    .rotationEffect(Angle(degrees: 270.0))
+    .animation(.none) 
+```
+
+- trim : 0~1 사이의 값으로 도형의 몇 %만 그릴 지 결정한다. progressAmount 값은 MainViewModel의 timeAmount 값에 바인딩 되어 있어, MainViewModel에서 타이머 이벤트를 수신할 때 마다 timeInterval의 값을 더해주면 CGFloat(progressAmount / totalTime)의 값이 timeInterval만큼 더해져 view가 자동으로 업데이트 된다. 
+- stroke : 도형의 borderline을 중앙에 놓고 그린 선이다.
+- strokeBorder : 도형의 borderline 안으로 그린 선이다.
+- rotationEffect : 기본적으로 도형을 그리는 시작점은 x축의 양의 축이다. 이 축으로부터 몇 도 돌려 놓을지 정하는 property다.
+- animation : 여러가지 다른 애니메이션을 사용해보았지만 애니메이션을 없애고 대신에 타이머의 간격을 줄이는 것이 더 자연스러워 보여 이렇게 설정해주었다. 
+
+
+참고자료: [How to build a circular progress bar in SwiftUI - Simple Swift Guide](https://www.simpleswiftguide.com/how-to-build-a-circular-progress-bar-in-swiftui/)
 
 
 ## 색을 채워나가는 게 아니라 지워가는 걸로 바꾸는 법 고민 중
 
-
-
+현재 애니메이션은 0에서 30까지 채워나가는 방식으로 구성되어 있다. 그런데 의미적으로는 남은 시간을 표시하는 게 더 좋을 것 같다는 의견이 나왔다. 처음에는 꽉 차 있는 상태고, 시간이 지날 수록 비어나가는 애니메이션으로 표현하는 것이다. 지금은 아직 이 애니메이션을 구현할 방법을 찾지 못하여 이렇게 구현해 놓았지만 향후 남은 시간은 표현하는 방식으로 변경할 예정이다. 
 
 ## 타이머
+
+이렇게 구현된 프로그레스 바는 다음과 같이 동작한다. 시간이 만료되면 초와 비밀 번호, 그리고 프로그레스바가 새롭게 업데이트 된다.
 
 ![메인뷰프로그래스바비번변경](https://user-images.githubusercontent.com/44443949/100205504-8c202600-2f48-11eb-8fa5-b38fdea06f7a.gif)
 
 
 ## 타이머가 publish하는 이벤트를 수신해서 값을 변경시키는 작업을 어떤 식으로 동작하게 하면 좋을 까? 뷰가 onReceive하는 게 좋은 구조인가? 
 
-
+처음에는 초를 표현하는 Text뷰, 프로그레스 뷰, 비밀번호 Text뷰에서 OnReceive로 로직을 처리해주었다. 그런데 이렇게 하면 뷰에서 데이터 처리 로직을 가지고 있게 된다. 그래서 이를 MainViewModel에 모두 옮기고 Timer에 subscribe하는 방식으로 변경하였다. sink함수에서 Published 데이터를 변경하면 여기에 바인딩 되어 있는 뷰가 자동으로 업데이트 된다. 
 
 ## 타이머를 그대로 신뢰해도 좋은가? 
 
--> 역시 문제
+타이머의 발생 주기가 0.01초이기 때문에 타이머 이벤트가 발생할 때 마다 프로그레스바의 상태값에 0.01을 더하고 이 값이 30이 되면 0으로 초기화 하면 될 거라고 생각했다. 그래서 프로그레스 바는 이렇게 로직을 구성했었다. 반면 초를 표현하는 상태값은 콤바인의 map 함수를 통해 처음 시작 시간(고정값)으로부터 몇 초가 지났는지를 매 번 계산하고 여기서 30으로 모듈러 연산을 한 값으로 표현했다. 
+
+처음에는 잘 나오는 가 싶더니, 시뮬레이터를 돌려놓고 5분 정도 지나니 초 텍스트와 프로그레스바의 초기화 시점이 안맞기 시작했다. 프로그레스바는 타이머의 이벤트 발생 시점마다 갱신되고, 초는 매번 고정 값(타이머의 시작시간)으로부터 몇 초 떨어져있는 지를 계산하여 구했던 것이 이러한 차이를 발생 시킨 것이다. 이것은 타이머가 정해진 주기마다 항상 시간 이벤트를 발생 시킨다고 보장할 수 없기 때문에 발생한 문제다. 
+
+그래서 프로그레스 바의 값도 매번 정확한 시간을 반영하여 업데이트 하도록 수정해주었다. 
 
 
+## 딱 변하는 그 한 순간만, 정수가 되는 그 한 순간에만 업데이트를 하는 방법이 없을까? 
 
-## → 딱 변하는 그 한 순간만, 정수가 되는 그 한 순간에만 업데이트를 하는 방법이 없을까? 
+초 텍스트가 바인딩 되어 있는 timeString은 타이머의 이벤트 발생 주기 마다 업데이트 될 필요가 없다. 오직 그 값이 정수가 되는 순간에 만 한 번 업데이트 해주면 된다. 그래서 이를 위해 lastSecond라는 변수를 두어 lastSecond와 달라지는 한 순간만 업데이트 하도록 해주었다.
 
--> lastSecond
+
+**(지금 보니 lastSeconds가 맞는 변수명인 것 같다..!)**
+
+
+## 타이머의 시작 시간
+
+처음에는 Timer의 시작 시간을 단순히 Date()로 설정하였다. 그래서 앱이 시작하는 시간이 타이머의 시작 시간이었다. 하지만 우리 앱은 그렇게 동작하면 안된다. 현재 시간을 30초로 모듈러 연산한 값이 타이머의 시작이 되어야 한다. 만약 앱을 실행시킨 시간이 0시 0분 15초라면, 앱을 켰을 때 프로그레스바와 초 값이 15초를 가리키고 있어야 하는 것이다. 
+
+```swift
+timer
+    .map({ (output) in
+        return output.timeIntervalSince(self.now)
+    })
+    .map({ (timeInterval) in
+        return Int(timeInterval)
+    })
+    .sink { [weak self] (seconds) in
+    ...
+
+```
+그래서 위와 같이 되어 있던 코드를 아래와 같이 수정해주었다. 
+```swift
+timer
+    .map({ (output) in
+        return output.timeIntervalSince(self.todaySartTime ?? Date())
+    })
+    .map({ (timeInterval) in
+        return Int(timeInterval) % Int(self.totalTime)
+    })
+    .sink { [weak self] (seconds) in
+    ...
+
+```
+todaySartTime로 오늘의 0시 0분 0초 값을 구하고, 이 순간부터 현재 시간까지 지나온 초값을 구했다. 그리고 이 값을 30초로 모듈러 연산을 해주었다. 
 
 
 ## TextView 비밀번호 출력할 때 고민
 
+6자리 비밀번호를 뷰에 표시할 때에는 왼쪽 세자리와 오른쪽 세자리의 간격이 벌어져 있어야 한다. 이를 위해 애초에 상태값의 가운데에 spacing을 줄까 고민이 되었다. 하지만 뷰에 표시하는 방법은 뷰의 책임이라는 판단이 들어서 텍스트 사이의 공간을 두는 것은 뷰가 처리하게 하기로 했다.
 
-## 큐알 찍으면 넘어오는 값
+그래서 HStack에 넣고 spacing으로 간격을 줄까 했지만, Text뷰에 + 연산이 된다는 것을 보고 아래와 같이 하기로 결정했다.
 
+```swift
+(Text(mainCellVM.password.prefix(3))
+    + Text(" ")
+    + Text(mainCellVM.password.suffix(3)))
+    .foregroundColor(.white)
+    .font(.system(size: 30))
+    .fontWeight(.bold)
+```
 
 
 ## Gradient Extension
+
+셀의 색을 지정할 때 그라데이션을 주는 로직을 다음과 같이 extension으로 만들어 사용하기로 했다.
+
+```swift
+
+extension LinearGradient {
+    static let pink = makeGradient(startColor: Color.pink1, endColor: Color.pink2)
+    static let mint = makeGradient(startColor: Color.mint1, endColor: Color.mint2)
+    static let salmon = makeGradient(startColor: Color.salmon1, endColor: Color.salmon2)
+    static let blue = makeGradient(startColor: Color.blue1, endColor: Color.blue2)
+    static let brown = makeGradient(startColor: Color.brown1, endColor: Color.brown2)
+    static let navy = makeGradient(startColor: Color.navy1, endColor: Color.navy2)
+    
+    static func makeGradient(startColor: Color,
+                             endColor: Color) -> LinearGradient {
+        LinearGradient(gradient: Gradient(colors: [startColor, endColor]),
+                       startPoint: .top,
+                       endPoint: .bottom)
+    }
+}
+
+```
 
 
 ## LazyVGrid에서 row 높이 맞추기
 
 
+
 ## SwiftUI에는 SearchBar가 없다?!
+
+그래서 TextField를 사용해서 구현했다. 
+
 
 ## 뷰 나누기.. 얼마나 잘게 나누고 어디서부터 어디까지 그룹화해야할까??
 
