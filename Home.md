@@ -26,7 +26,7 @@ TOTP가 궁금한 사람들 소개
 #### [J008 강진구](https://github.com/xortm854)
 - 생일: 3월 17일
 - 별자리: 물고기자리([운세](https://photowork.co.kr/124#:~:text=2020%EB%85%84%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EB%AC%BC%EA%B3%A0%EA%B8%B0%EC%9E%90%EB%A6%AC%EB%8A%94%20%EC%A2%80%20%EB%8B%A4%EB%A5%B8%EC%82%AC%EB%9E%8C%EC%97%90%EA%B2%8C,%EB%8F%99%EB%A3%8C%EB%A5%BC%20%EB%A7%8C%EB%82%A0%20%EC%9A%B4%EC%84%B8%EC%9E%85%EB%8B%88%EB%8B%A4.) - 소름)
-- MBTI: ENFJ-A *정의로운 사회운동가, *
+- MBTI: ENFJ-A *정의로운 사회운동가, 언변능숙형*
 - 취미: 헬스, 딩굴기
 - 꿈: 죽어도 TOTP 프로젝트는 완성시키기
 - 좋아하는 음식: 치킨, 물회, 마라탕
