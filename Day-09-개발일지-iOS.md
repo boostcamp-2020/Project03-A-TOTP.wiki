@@ -95,13 +95,16 @@ iOS 팀원 간 정해진 룰이 있었는데, 리뷰를 받고 머지 승인을 
 #### 폴더 Depth가 있는 프로젝트에서 Pod 경로 찾기
 - 어진님이 개인 Repo에서 Test해보았던 코드를 그대로 사용하려다 보니, 폴더 구조 Depth가 있는 우리 TOTP 프로젝트에서 pod이 설치되지 않는 상황이 발생했다!!!!
 - 이때, before_install에있는 pod설치 코드를 넣기 전에`cd pod파일경로`로 pod 경로를 찾아주어 해결하였다.
-    - 짜잔~ TravisCI Build가 Pass한 모습
+    - 짜잔~ TravisCI Build가 Pass한 모습<br>
         <img width="602" alt="스크린샷 2020-11-24 오후 4 45 38" src="https://user-images.githubusercontent.com/26567846/100095591-18294380-2e9e-11eb-8d2c-be66605b4fec.png">
 
 
 ### plist 파일을 그룹으로 넣었더니 생긴 문제
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/177191ee-92e6-4ae8-8b8f-deaead861565/_2020-11-24__5.30.38.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/177191ee-92e6-4ae8-8b8f-deaead861565/_2020-11-24__5.30.38.png)
+plist 파일을 Common 그룹에 넣었더니, 프로젝트에서 인식을 못하는 상황이 벌어졌다. 그래서 아래와 같이 경로 설정을 다시 해주어야 했다. 
+
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/177191ee-92e6-4ae8-8b8f-deaead861565/_2020-11-24__5.30.38.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201130%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201130T045429Z&X-Amz-Expires=86400&X-Amz-Signature=9327caedf9c491cfa4c8a9b6dff363b3874fe46ed915620b87e1ce4c5cc2fab2&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2020-11-24__5.30.38.png%22)
+
     
 
 
