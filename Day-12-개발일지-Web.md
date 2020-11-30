@@ -8,7 +8,9 @@
 - 강진구
 
 - 문석암
-
+  - session check 미들웨어 적용 고려
+  - DB에 Log table에 sid 값 및 로그인 로그아웃 상태값 확인
+  - session key로 사용될 정보 고려
 
 - 이도경
 
