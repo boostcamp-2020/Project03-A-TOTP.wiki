@@ -239,6 +239,7 @@
 - [Styled-component]
 - [Mysql]
 - [Redis](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Redis)
+- [Redis 설치 및 설정적용](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Redis-%5B-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%A4%EC%A0%95-%EC%A0%81%EC%9A%A9-%5D)
 - [React]
 - [사용자 스토리 활용하기](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [csrf](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/csrf)
