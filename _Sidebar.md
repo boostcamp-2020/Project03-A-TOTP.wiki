@@ -109,7 +109,7 @@
 - [Day1](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-08-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-iOS)
 - [Day2](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-09-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-iOS)
 - [Day3](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-10-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-iOS)
-- [Day4]()
+- [Day4](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-11-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-iOS)
 - [Day5]()
 
 </p>
