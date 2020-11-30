@@ -18,15 +18,19 @@
 
 ## 개발환경설정
 
+<br>
 
 ### 프로젝트 이름 설정
 
 우리의 자랑스러운 앱 이름으로 프로젝트 이름을 설정하였다. "DaDaIkSeon"
 
+<br>
+
 ### .gitignore 설정
 
 ***gitignore.io***에서 xcode, macOS, swift, cocoaPods를 선택하여 파일을 생성했다. 
 
+<br>
 
 ### 깃허브 2FA로 인해 생긴 일
 
@@ -39,6 +43,7 @@
 <img width="789" alt="스크린샷 2020-11-24 오후 2 17 18" src="https://user-images.githubusercontent.com/26567846/100097156-c8e41280-2e9f-11eb-96b1-da1919733a06.png">
 
 
+<br>
     
 ### 린트 설정
 
@@ -51,6 +56,7 @@ swiftLint를 사용하여 Convention을 맞춰보기로 결정했었다. 그래�
     - 읽기 위해 넣는 코드가 아니기 떄문
 
 
+<br>
 
 ### 코코아 팟 버전 이슈
 
@@ -76,21 +82,29 @@ cocoapod을 삭제하고 다시 버전을 확인했더니 아래와 같은 결�
 
 결국 다시 gem으로 cocoapod을 설치했고 잘 마무리 되었다. 
 
+<br>
 
 ### 셀프 머지 시스템
 
 iOS 팀원 간 정해진 룰이 있었는데, 리뷰를 받고 머지 승인을 다른 팀원에게 받더라도 머지는 본인이 하는 것이었다. 그런데 재명님이 승인하고 바로 머지하는 일이 있었다. 주의 바람!
 
+<br>
 
 ### 트래비스 설정
 > Web의 도경님이 TravisCI 밑 작업을 해주셔서 iOS는 코드만 넣어 설정할 수 있었다!!!
+
+<br>
 
 #### iOS만 빌드할 수 있도록 설정하기
 - 우리가 작업하는 dev-iOS브랜치에 있는 .travis.yml파일에 Web 설정 부분도 있었다. 이를 지우고 iOS만 남겨도 Travis CI가 잘 돌까...?
 - 결과는 성공이었다! iOS 설정 코드만 남기고 다 지울 수 있었다!
 
+<br>
+
 #### PR단계에서 TravisCI 돌리기
 - 머지 후 빌드에서 PR을 날릴 때에 Travis가 돌 수있도록 변경했다.
+
+<br>
 
 #### 폴더 Depth가 있는 프로젝트에서 Pod 경로 찾기
 - 어진님이 개인 Repo에서 Test해보았던 코드를 그대로 사용하려다 보니, 폴더 구조 Depth가 있는 우리 TOTP 프로젝트에서 pod이 설치되지 않는 상황이 발생했다!!!!
@@ -98,18 +112,18 @@ iOS 팀원 간 정해진 룰이 있었는데, 리뷰를 받고 머지 승인을 
     - 짜잔~ TravisCI Build가 Pass한 모습<br>
         <img width="602" alt="스크린샷 2020-11-24 오후 4 45 38" src="https://user-images.githubusercontent.com/26567846/100095591-18294380-2e9e-11eb-8d2c-be66605b4fec.png">
 
+<br>
 
-### plist 파일을 그룹으로 넣었더니 생긴 문제
+## plist 파일을 그룹으로 넣었더니 생긴 문제
 
 plist 파일을 Common 그룹에 넣었더니, 프로젝트에서 인식을 못하는 상황이 벌어졌다. 그래서 아래와 같이 경로 설정을 다시 해주어야 했다. 
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/177191ee-92e6-4ae8-8b8f-deaead861565/_2020-11-24__5.30.38.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201130%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201130T045429Z&X-Amz-Expires=86400&X-Amz-Signature=9327caedf9c491cfa4c8a9b6dff363b3874fe46ed915620b87e1ce4c5cc2fab2&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22_2020-11-24__5.30.38.png%22)
 
-    
+<br>    
 
 
-
-### 주석 
+## 주석 
 
 파일 생성하면 자동으로 생성되는 주석
 
@@ -125,8 +139,9 @@ plist 파일을 Common 그룹에 넣었더니, 프로젝트에서 인식을 못�
 
 재명님은 이거 지우는 게 갠취, 어진님은 안 지우는 게 갠취. 안지우기로 결정했다. 
 
+<br>
 
-### 메인화면 그리드 레이아웃 설정
+## 메인화면 그리드 레이아웃 설정
 
 빠르게 알고 있는 범위 내에서 레이아웃을 잡아보았다. 
 
@@ -144,6 +159,7 @@ plist 파일을 Common 그룹에 넣었더니, 프로젝트에서 인식을 못�
 
 그래서 우선 학습을 하기로 했다. 
 
+<br>
 
 ## VSCode 라이브 쉐어 
 
