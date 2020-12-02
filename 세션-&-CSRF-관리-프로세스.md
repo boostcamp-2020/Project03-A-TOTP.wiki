@@ -111,27 +111,8 @@ POST /api/auth/password/email
   id: 'user-id',
   name: 'name',
   birth: 'birth',
-}
-```
-*Response*
-```
-200 OK
-{
-  "authToken": "qhrejryxGtnLQe40nNetYPLp5H9sCMnG82ULd7jANTcI8hW61bDoTUGdp64u"
-}
-
-400 Bad Request
-{
-  "message": "bad id"
-}
-```
-*Reqeust*
-```
-PUT /api/auth/password/email
-{
   totp: '123456',
-  "authToken": "qhrejryxGtnLQe40nNetYPLp5H9sCMnG82ULd7jANTcI8hW61bDoTUGdp64u",
-  "reCaptchaToken": "afagewgnjrwfwfjwefjqjp"
+  reCaptchaToken: "afagewgnjrwfwfjwefjqjp"
 }
 ```
 *Response*
@@ -140,7 +121,13 @@ PUT /api/auth/password/email
 {
   message: "mail was sent"
 }
+
+400 Bad Request
+{
+  "message": "bad id"
+}
 ```
+
 #### 비밀번호 변경
 *Reqeust*
 *Response*
