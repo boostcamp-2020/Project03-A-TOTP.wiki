@@ -102,3 +102,45 @@
   cookie: sid002
 }
 ```
+
+### 비밀번호 찾기 메일 발송
+*Request*
+```
+POST /api/auth/password/email
+{
+  id: 'user-id',
+  name: 'name',
+  birth: 'birth',
+}
+```
+*Response*
+```
+200 OK
+{
+  "authToken": "qhrejryxGtnLQe40nNetYPLp5H9sCMnG82ULd7jANTcI8hW61bDoTUGdp64u"
+}
+
+400 Bad Request
+{
+  "message": "bad id"
+}
+```
+*Reqeust*
+```
+PUT /api/auth/password/email
+{
+  totp: '123456',
+  "authToken": "qhrejryxGtnLQe40nNetYPLp5H9sCMnG82ULd7jANTcI8hW61bDoTUGdp64u",
+  "reCaptchaToken": "afagewgnjrwfwfjwefjqjp"
+}
+```
+*Response*
+```
+200 OK
+{
+  message: "mail was sent"
+}
+```
+#### 비밀번호 변경
+*Reqeust*
+*Response*
