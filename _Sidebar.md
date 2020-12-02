@@ -41,11 +41,11 @@
 <details><summary> 3주차 </summary>
 <p>
 
-- [Day1]()
+- [Day1](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-15-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day2]()
-- [Day3]()
-- [Day4]()
-- [Day5]()
+- [Day3](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-17-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day4](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-18-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day5](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-19-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </p>
 </details>
