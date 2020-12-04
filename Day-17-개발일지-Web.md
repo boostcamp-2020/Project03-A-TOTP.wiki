@@ -8,7 +8,7 @@
 어찌저찌 직접 Truncate 과정을 코드로 구현하였지만.. 문제는 QR Code를 찍어서 결과를 보니 .. 값이 달랐다 !!!!!  내가 구현한 코드가 틀렸을 수도 있다는 생각에 코드를 뜯어보고 있던 와중 .. 코드는 문제가 없다 👊 라는 판단이 들어서 구현하는 방식을 찾아다녔습니다.
 
 이 때 들어온 빛 한줄기 🎇  
-![buffer](https://user-images.githubusercontent.com/41230031/101132583-94fcb000-364a-11eb-808d-514f7cbd40f8.JPG)
+![buffer](https://user-images.githubusercontent.com/41230031/101132583-94fcb000-364a-11eb-808d-514f7cbd40f8.JPG)  
 출처 : https://hackernoon.com/how-to-implement-google-authenticator-two-factor-auth-in-javascript-091wy3vh3  
 TimeStamp 값을 스트링 그대로 넣어주는 것이 아니라 Buffer를 통해서 Little Endian에서 Big Endian으로 바꿔서 넣어줘야 한다는 것 이었습니다. 이부분을 수정하고 나니 Google Authentication 과 일치하는 TOTP 6자리를 갖을 수 있게 되었습니다 ~! 내일 이부분을 함께 공유하면 좋을 것 같습니다.
 
