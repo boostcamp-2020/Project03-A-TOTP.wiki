@@ -1,3 +1,4 @@
+
 ## 개발일지
 ### TOTP Truncation 구현
 월요일에 멘토님과 회의를 했을 때 TOTP 관련 미들웨어들은 많이 나와있기 때문에 직접 구현해보셨으면 좋겠다고 하셨다 ! 그래서 TOTP 6자리를 뽑아내서 입력받은 값을 비교하는 방식을 Truncation과정을 직접 구현보기로 했다. 후우 우선 구조적으로는 
@@ -11,6 +12,7 @@
 ![buffer](https://user-images.githubusercontent.com/41230031/101132583-94fcb000-364a-11eb-808d-514f7cbd40f8.JPG)  
 출처 : https://hackernoon.com/how-to-implement-google-authenticator-two-factor-auth-in-javascript-091wy3vh3  
 TimeStamp 값을 스트링 그대로 넣어주는 것이 아니라 Buffer를 통해서 Little Endian에서 Big Endian으로 바꿔서 넣어줘야 한다는 것 이었습니다. 이부분을 수정하고 나니 Google Authentication 과 일치하는 TOTP 6자리를 갖을 수 있게 되었습니다 ~! 내일 이부분을 함께 공유하면 좋을 것 같습니다.
+
 
 ## 개인회고
 ### 진구
@@ -27,3 +29,9 @@ TimeStamp 값을 스트링 그대로 넣어주는 것이 아니라 Buffer를 통
 저녁에는 새로 수정한 Input 컴포넌트로 로그인 창을 수정했다. 로그인 폼도 완성하고 모달에도 애니메이션을 주었더니 더 그럴싸해졌다.. 
 
 이제 세션, totp 구현이 큰 숙제가 될 것 같은데 데모 전까진 어느정도 구현을 하려면 계속 열심히 달려야 할 듯 하다.
+
+
+### 석암
+
+아이디 찾기 관련  API 를 구현하였다 일치하는 정보를 받아서 Email 로 전송해주는 작업이였다. 진행에 있어서 어려움은 없었다. 관련해서 FE 작업도 진행하는데 있어서 많은 부분이 재사용 되어지고 있어서 작업 자체는 수월했으나 여전히 타입을 주는 것은 쉽지 않는 작업이였다. 밀린 Session API 들은 다음주로 작업을 미뤄야 겠다는 생각이 들었다.
+항상 백업을 잘하고 다니자...
