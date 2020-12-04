@@ -1,5 +1,6 @@
 # TOTP !!
 
+![](https://miro.medium.com/max/1540/1*77UlFIFlzc9ySqJOB8a4Cw.jpeg)
 
 ## 2FA (Two Factor Authentication)
 
@@ -11,7 +12,7 @@
 
     1. 정보 - 비밀 번호, 핀 번호
     2. 소유물 - 인증 카드, 스마트폰
-    3. 소유물 - 인증 카드, 스마트폰
+    3. 생체 - 얼굴, 지문
 
 보통 1번 수단으로만 인증을 한다. 하지만.. 하는 게 좋다. 
 
@@ -35,29 +36,55 @@
 
 ## TOTP 
 
-TOTP는 2FA의 방법 중 소유물(디바이스)을 사용하는 추가적인 인증 수단이다. 바로 TOTP 사용법을 알아보면서 TOTP에 대해 이해해보자.
+TOTP는 2FA의 방법 중 소유물(디바이스)을 사용하는 2FA의 방법 중 하나이다. 바로 TOTP 사용법을 알아보면서 TOTP 이해 GO 👇
 
 [RFC 4226](https://tools.ietf.org/html/rfc4226)
 [RFC 6238](https://tools.ietf.org/html/rfc6238)
 
+<br>
+
+
 ### TOTP로 2FA하기
 
-1. 서버에 2FA 인증 요청하기 
+<br>
+
+
+1. **서버에 2FA 인증 요청하기**
+
     구글, 깃허브와 같은 사이트에서도 2FA를 제공한다. 2FA를 하겠다고 하면 서버는 해당 유저를 위한 고유한 키값을 생성한다. 그리고 이 키 값으로 QR코드를 만들어 유저에게 보여준다.
     
-   사진 - 구글에 요청 -> 큐알까지(노출해도 상관 없음. 등록안했으니)
+<br>
     
-2. 디바이스에 키값 전달
-    QR코드를 찍으면 디바이스에 키값이 들어있는 URL이 디바이스에 전달된다. TOTP앱은 이 키값을 저장하고 현재 시간과 키값을 시드로 사용하여 6자리 비밀번호를 생성한다. 
-    (QR코드와 함께 디바이스를 잃어버렸을 때를 대비하여 복구 코드도 제공한다. 이 코드는 따로 잘 보관해두어야 한다. 안그랬을 때에는... ) -> 어진님 썰
+|![](https://user-images.githubusercontent.com/44443949/101112489-c2346880-3620-11eb-9826-22fa8c8d54c3.png)|![](https://user-images.githubusercontent.com/44443949/101112496-c6f91c80-3620-11eb-9df1-a64a851e109c.png)|![](https://user-images.githubusercontent.com/44443949/101112498-c82a4980-3620-11eb-8fa8-29c8f6819ec9.png)|
+|---|---|---|
+    
+    
+<br><br>
+    
+2. **디바이스에 키값 전달**
 
-3. 키값 보관
+    QR코드를 찍으면 디바이스에 키값이 들어있는 URL이 디바이스에 전달된다. TOTP앱은 이 키값을 저장하고 현재 시간과 키값을 시드로 사용하여 6자리 비밀번호를 생성한다. 
+    (QR코드와 함께 디바이스를 잃어버렸을 때를 대비하여 복구 코드를 제공해주는 경우도 있다. 이 코드는 따로 잘 보관해두어야 한다. 안그랬을 때에는... )
+    
+<center>
+    
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/44443949/101113148-1ee45300-3622-11eb-8b92-18967ef8e785.gif)
+
+</center>
+
+<br>
+
+3. **키값 보관**
+
     유저는 이 번호를 서버에게 알려주고 2FA 등록을 완료한다. 그러면 서버는 이 키값을 보관한다. 유저와 서버 양쪽이 같은 키값을 보유하게 된 상태다. 
     
+<br>
     
-4. 2FA 로그인 
+4. **2FA 로그인**
+
     이 후에 해당 사이트에 로그인을 하게되면, 비밀 번호 로그인 후에 6자리 번호를 입력하라는 화면이 나오게 된다. 유저는 TOTP 앱이 생성한 6자리 비밀번호를 확인하고 입력한다. 
 
+<br>
 <br>
 <br>
 
@@ -87,19 +114,19 @@ TOTP를 생성하기 위해 필요한 값이 두 개가 있다.
 
 <br>
 
-### base32 인/디코딩
+### base32 
 
 서버가 생성해 내는 키 값은 바이너리 데이터다. 이 데이터를 URL에 담아 QRCode로 전달하기 위해서 적절한 포맷 변경이 필요하다. 이 때 사용되는 방법이 바로 base32다.
 
-- 32bit로 문자 테이블
+- 변환
 
-4byte씩 그룹으로 만들고 5비트씩 잘라서 문자로 변환한다.
+변환 대상인 데이터를 40bits 단위로 묶는다. 그리고 이 안에서 5bit로 또 다시 묶는다. 이 5bit를 아래 테이블을 참조하여 문자로 변환한다.
 
 ![](https://preview.redd.it/wycpdbme56j21.png?width=614&format=png&auto=webp&s=62f1f9deee55961667342e9b8ab28ecb75ff7530)
 
 - 패딩
 
-이 때 4byte로 딱 나누어 떨어지지 않는 경우가 있다. 이 때에는 그룹의 나머지 비트를 모두 0으로 채운다. 그리고 문자로 변환할 때에는 "="를 사용하여 표현한다. 
+이 때 40bits로 딱 나누어 떨어지지 않는 경우가 있다. 이 때에는 그룹의 나머지 비트를 모두 0으로 채운다. 그리고 문자로 변환할 때에는 "="를 사용하여 표현한다. 
 
 ![](https://preview.redd.it/udwee9pg56j21.png?width=829&format=png&auto=webp&s=11d26d935ce1b3c4e0f85d3fcd14884ebd7aab80)
 
@@ -159,15 +186,15 @@ TOTP는 HOTP(HMAC-based One-time Password algorithm) 알고리즘을 사용한�
 
 #### MAC이란?
 
-MAC 알고리즘이란, 상대방이 보낸 메세지가 오면서 변하진 않았는지, 상대방이 보낸 것이 맞는지 확인하는 알고리즘이다. 
+MAC(message authentication code)는 말 그대로 '메세지 인증 코드'다. 상대방이 보낸 메세지가 오면서 변하진 않았는지, 상대방이 보낸 것이 맞는지 확인하는 코드다. 양 쪽이 키 값과 MAC 계산 함수를 공유하여 상대방이 보낸 메세지의 MAC값이 내가 계산한 MAC값과 일치한지 확인하여 인증을 하게 된다.
 
-> 너가 보낸거 맞아??🤔를 확인해주는 알고리즘 
+> 너가 보낸거 맞아??🤔를 확인해주는 코드
 
-서로 같은 키값을 가지고 있고, 이 키 값으로 인증코드를 계산하여 일치한 경우 통과!
+서로 같은 키값을 가지고 있고, 이 키값을 가지고 같은 알고리즘으로 인증코드를 계산하여 일치한 경우 통과!
 
 #### HMAC 이란?
 
-해시 함수를 사용하여 인증코드를 만드는 MAC 알고리즘이다. TOTP에서는 HMAC-SHA-1 사용하여 비밀번호를 생성한다.     
+해시 함수를 사용하여 인증코드를 만드는 MAC 알고리즘이다. TOTP에서는 HMAC-SHA-1 사용하여 비밀번호를 생성한다. 이 알고리즘을 거치고 나면 20Byte짜리 해시값이 생성된다.
 
 - CrypttoKit 사용 
 
@@ -185,19 +212,23 @@ let hash = HMAC<Insecure.SHA1>.authenticationCode(
 
 ## 6자리 비밀번호 추출하기 
 
-이렇게 추출된 20byte 해시값으로 부터 6자리 비밀번호를 생성해야 한다. 
+이렇게 추출된 20byte 해시값으로 부터 6자리 TOTP 비밀번호를 생성해야 한다. 
 
 ![](https://ldap.or.kr/wp-content/uploads/2020/09/Truncate3.jpg)
 
-[사진 참고](https://ldap.or.kr/1373-2/)
+- 20 byte 데이터를 요소가 1Byte인 배열로 본다. 
+- 마지막 요소의 마지막 4비트를 인덱스로 사용하여 이 배열에 접근한다. 
+- 이 요소를 포함하여 4개의 요소를 추출한다. 
+- 이렇게 추출된 4바이트에서 10^6 모듈러 연산을 통해 6자리 비밀번호를 추출한다.
 
-20 byte 데이터를 요소가 1Byte인 배열로 본다. 그리고 마지막 요소의 마지막 4비트를 인덱스로 사용하여 이 배열에 접근한다. 이 요소를 포함하여 4개의 요소를 추출한다. 이렇게 추출된 4바이트에서 10^6 모듈러 연산을 통해 6자리 비밀번호를 추출한다. 
+[사진 출처](https://ldap.or.kr/1373-2/)
+[base 32 설명](http://www.herongyang.com/Encoding/Base32-Encoding-Algorithm.html)
 
 <br>
 
 - 형변환
 
-1byte씩 접근하기 쉽게 Array<UInt8>로 만들어 준다.
+바이너리 데이터를 1byte씩 접근하기 쉽도록 Array<UInt8>로 형변환을 해준다.
 
 ```swift
 let hmac = Array<UInt8>(hash)
@@ -205,8 +236,7 @@ let hmac = Array<UInt8>(hash)
 
 - 4비트 
 
-먼저 가장 마지막 4비트를 인덱스로 사용하기 때문에 이를 추출해준다.
-
+먼저 가장 마지막 4비트를 인덱스로 사용하기 위해 추출해준다.
 
 ```swift
 let offset = Int((hmac.last ?? 0x00) & 0x0f)
@@ -221,9 +251,12 @@ let offset = Int((hmac.last ?? 0x00) & 0x0f)
 ```swift
 let truncatedHMAC = Array(hmac[offset...offset + 3])
 
-var number = truncatedHMAC.reduce(UInt32(0)) { (lastValue, oneByteValue) -> UInt32 in
-    return (lastValue << 8) + UInt32(oneByteValue)
-}
+var number = truncatedHMAC.reduce(UInt32(0)) { 
+    (lastValue, oneByteValue) -> UInt32 in
+    
+        (lastValue << 8) + UInt32(oneByteValue)
+        
+    }
 ```
 
 > RFC 4226 예시 코드
@@ -278,7 +311,8 @@ if strNum.count == digits {
     result = strNum
 }
     
-let prefixedZeros = String(repeatElement("0", count: (digits - strNum.count)))
+let prefixedZeros 
+    = String(repeatElement("0", count: (digits - strNum.count)))
 result = (prefixedZeros + strNum)
 
 ```
@@ -289,11 +323,3 @@ result = (prefixedZeros + strNum)
 
 - base32 decoder 
 - HMAC, SHA-1 
-
-
-<br>
-
-## 최종 결과물, 결과 값 - 앱 짤로 보여주기
-
-
-끝!
