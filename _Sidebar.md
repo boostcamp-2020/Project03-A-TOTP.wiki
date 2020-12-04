@@ -226,7 +226,7 @@
 ### 회고 ✏
 - [1주차](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [3주차](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [3주차]()
 - [4주차]()
 - [5주차]()
 
