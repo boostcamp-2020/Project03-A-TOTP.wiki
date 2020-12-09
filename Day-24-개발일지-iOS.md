@@ -52,6 +52,34 @@ For use in Xcode 11 or later이 있는
 [카메라 권한 설정](https://developer.apple.com/documentation/avfoundation/cameras_and_media_capture/requesting_authorization_for_media_capture_on_ios)
 
 
+```swift
+import AVFoundation
+
+    func authoriztionCapture() -> Bool {
+        switch AVCaptureDevice.authorizationStatus(for: .video) {
+            case .authorized: // The user has previously granted access to the camera.
+                return true
+                //self.setupCaptureSession()
+                break;
+            case .notDetermined: // The user has not yet been asked for camera access.
+                AVCaptureDevice.requestAccess(for: .video) { granted in
+                    if granted {
+                      //  self.setupCaptureSession()
+                    }
+                }
+                break;
+            case .denied: // The user has previously denied access.
+                return false
+
+            case .restricted: // The user can't grant access due to restrictions.
+                return false
+        }
+        return true
+    }
+
+```
+
+
 <br>
 
 ## 개인 회고
