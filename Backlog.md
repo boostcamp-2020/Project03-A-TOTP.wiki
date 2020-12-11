@@ -1,5 +1,7 @@
 [HackMD](https://hackmd.io/4qfDE3_hSN-KxGbJfHiO1A)
 
+[spreadsheets](https://docs.google.com/spreadsheets/d/1MIdZLMm17_6BkAFwgzBEqwOhjIRPjIdx9FFJTBI4LZw/edit#gid=0)
+
 <br>
 
 backlog
