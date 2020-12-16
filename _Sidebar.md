@@ -236,7 +236,7 @@
 
 - [Travis CI](https://www.notion.so/shroad/Travis-CI-a5f1522e639648f193baf17112907bbf)
 - [HMAC](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/HMAC)
-- [Axios]
+- [Http 라이브러리 비교 (Axios)](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/HTTP-Library-%EB%B9%84%EA%B5%90(-Axios-))
 - [Typescript]
 - [Styled-component]
 - [Mysql]
