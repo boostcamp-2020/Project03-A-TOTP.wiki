@@ -68,7 +68,7 @@
 - [Day1](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-29-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day2]()
 - [Day3]()
-- [Day4]()
+- [Day4](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Day-32-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day5]()
 
 </p>
