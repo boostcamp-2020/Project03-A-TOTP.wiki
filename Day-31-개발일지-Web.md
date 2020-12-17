@@ -1,5 +1,5 @@
 ## 개발일지
-### Axios Interceptor Request, Response 설정
+### Axios Interceptor Request설정
 Axios Interceptor를 하게 된 이유는 바로 CSRF_TOKEN 때문이었다.  
 이전에 로그인을 성공하면 CSRF_TOKEN을 세션에 넣어주고, 쿠키에 저장하여 클라이언트가 이후에 요청을 보낼 때 Body 또는 params안에 CSRF_TOKEN을 넣어보내서 Session안에 존재하는 CSRFTOKEN과 비교하는 과정을 구현해뒀다.  
 하 지 만 !  
