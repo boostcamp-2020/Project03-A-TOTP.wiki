@@ -1,5 +1,7 @@
 ## 개발일지
+
 ### Axios Interceptor Response설정
+
 어제 Requset를 설정하였다면 오늘은 뭐다 ? Response다 👦  
 Response는 왜 하게 되었냐면.. 바로 Error처리 때문이다.  
 현재 컴포넌트내에 있는 에러처리의 대부분은 catch문으로 alert만 띄워주고 있고, 어떤 컴포넌트는 필요하지만 alert를 띄워주고 있지 않다.  
@@ -28,6 +30,34 @@ Axios.interceptors.response.use(
 이렇게 filterCode Array을 이용해서 Error Code를 필터해줬고, 401코드는 공통적으로 처리해야할 액션을 여기서 취해줬다.  
 Front-end를 하면서 '에러는 어떻게 일괄적으로 처리하는거지 ?' 라는 궁금증을 갖곤했는데 Interceptros 또한 하나의 방법이 될 수 있다는 것을 알게 되었다.
 당연히 이방법말고도 다른 방법이 있을테니 꼭 다른 것도 찾아보자 !!
+
+<br>
+
+### useTOTPModal 커스텀 훅
+
+예전부터 생각했던 TOTPModal을 커스텀 훅으로 만드는 작업을 했다. 해당 모달은 로그인, 비밀번호 변경할 때 사용되는데 두 부분에서 중복되는 코드가 많아서 따로 훅으로 빼면 좋을 것 같았다.
+
+보니까 otp를 제출하는 로직만 다르고 나머지는 동일했다. 그리고 qrcode 재발급 부분도 외부에서 authToken을 전달받아야 하기 때문에 따로 뺄 수 없었다.
+
+결과적으로 qr재발급을 처리하는 reIssueHandler, otp 제출을 처리하는 submitHandler 2개를 입력으로 받고 필요한 모든 상태와 함수들을 리턴하는 훅을 만들 수 있었다.
+
+```javascript
+  const {
+    isModalOpen,
+    openModal,
+    closeModal,
+    TOTP,
+    setTOTP,
+    hasTOTPModalError,
+    modalDisabled,
+    errorMsg,
+    onReIssueQRCode,
+    onSubmitOTP,
+  } = useTOTPModal({ reIssueHandler, submitHandler });
+```
+
+
+<br>
 
 ## 개인회고
 ### 진구
