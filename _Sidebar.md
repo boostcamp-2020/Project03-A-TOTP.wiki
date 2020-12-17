@@ -239,7 +239,7 @@
 - [Http 라이브러리 비교 (Axios)](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/HTTP-Library-%EB%B9%84%EA%B5%90(-Axios-))
 - [Typescript]
 - [Styled-component]
-- [Mysql]()
+- [Mysql](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/DataBase-%EB%B9%84%EA%B5%90-(MySQL))
 - [Redis](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Redis)
 - [Redis 설치 및 설정적용](https://github.com/boostcamp-2020/Project03-A-TOTP/wiki/Redis-%5B-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%84%A4%EC%A0%95-%EC%A0%81%EC%9A%A9-%5D)
 - [React]
