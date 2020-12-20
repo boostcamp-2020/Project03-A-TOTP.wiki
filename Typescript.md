@@ -27,8 +27,8 @@
 현재 개발자들의 타입스크립트에 대한 인식은 꽤 좋은 편인 것을 알 수 있습니다.
 [출처: State of Frontend 2020](https://tsh.io/state-of-frontend)
 
-![image](https://user-images.githubusercontent.com/40662323/102707901-51f53a80-42e2-11eb-97c6-968549b4d66d.png)
-![image](https://user-images.githubusercontent.com/40662323/102707935-89fc7d80-42e2-11eb-919f-c337e5b72110.png)
+<img src="https://user-images.githubusercontent.com/40662323/102707901-51f53a80-42e2-11eb-97c6-968549b4d66d.png" width="800" />
+<img src="https://user-images.githubusercontent.com/40662323/102707935-89fc7d80-42e2-11eb-919f-c337e5b72110.png" width="800" />
 
 <br>
 
